@@ -29,14 +29,14 @@
 ### 👁️ Optical Management System
 - Built using **Java + OOP + MySQL**
 - Desktop application with CRUD operations  
-👉 https://github.com/your-username/optical-system
+👉 https://github.com/EashaAngali/optical-system
 
 ---
 
 ### 🩸 Blood Management System
 - Built using **Java + DSA (HashMap)**
 - Efficient data storage & retrieval (desktop app)  
-👉 https://github.com/your-username/blood-system
+👉 (https://github.com/EashaAngali/Blood-Management-System-Jawa-Swing-)
 
 ---
 
