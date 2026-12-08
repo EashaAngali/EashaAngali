@@ -109,18 +109,33 @@ A database-driven software application designed to manage hospital records using
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=EashaAngali&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EashaAngali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EashaAngali&theme=tokyonight"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EashaAngali&theme=tokyonight"/>
+</p>
+
+## 💻 Top Languages
+
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EashaAngali&theme=tokyonight"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EashaAngali&theme=tokyonight&utcOffset=5"/>
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EashaAngali&theme=tokyonight"/>
 </p>
 
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=EashaAngali&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=EashaAngali&theme=tokyonight&hide_border=true"/>
 </p>
+
 
 ---
 
