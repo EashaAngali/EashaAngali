@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Easha Angali</h1>
-<h3 align="center">Java Backend Developer | Spring | REST APIs | MySQL</h3>
+<h3 align="center">Software Engineer | Spring | REST APIs | MySQL</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=EashaAngali&label=Profile%20Views&color=0e75b6&style=flat" />
@@ -13,7 +13,7 @@
 - 🌱 Currently learning **Spring Framework (deep dive)**
 - 🧠 Strong understanding of **Data Structures (HashMap)**
 - 🤝 Open to collaborate on **Java Backend Projects**
-- 📫 Reach me at: **your-email@gmail.com**
+- 📫 Reach me at: **eashaangalikhatri@gmail.com**
 
 ---
 
