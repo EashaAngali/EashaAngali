@@ -1,87 +1,173 @@
 
-<h1 align="center">Hi 👋, I'm Easha Angali</h1>
-<h3 align="center">Software Engineer | Spring | REST APIs | MySQL</h3>
+<h1 align="center">Hi, I'm Easha Angali 👋</h1>
+<h3 align="center">Software Engineer</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=EashaAngali&label=Profile%20Views&color=0e75b6&style=flat" />
+Building responsive web applications and efficient software solutions.
 </p>
 
 ---
 
-## 🚀 About Me
-- 💻 Skilled in **Java (Core), OOP, REST APIs, MySQL**
-- 🌱 Currently learning **Spring Framework (deep dive)**
-- 🧠 Strong understanding of **Data Structures (HashMap)**
-- 🤝 Open to collaborate on **Java Backend Projects**
-- 📫 Reach me at: **eashaangalikhatri@gmail.com**
+## 👩‍💻 Professional Summary
+
+I am a passionate Software Engineer with hands-on experience in frontend and backend development. I work with HTML, CSS, and JavaScript to create responsive, interactive, and user-friendly web applications, while using Java, Spring Framework, Hibernate, REST APIs, and MySQL to develop efficient backend solutions.
+
+I have a strong foundation in Object-Oriented Programming, Data Structures, Algorithms, and Database Management. I enjoy solving problems, learning modern technologies, and developing practical software solutions that combine functionality, usability, and maintainability.
 
 ---
 
-## 🛠️ Tech Stack
-<p>
-  <img src="https://skillicons.dev/icons?i=java,c,spring,mysql,git,github,maven,postmen" />
-</p>
+## 🛠️ Technical Skills
+
+### Frontend Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Backend Development
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+
+### Database Management
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+### Core Computer Science Concepts
+
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms
+- Database Management Systems
+- CRUD Operations
+- Responsive Web Design
+- Software Development and Problem Solving
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 👁️ Optical Management System
-- Built using **Java + OOP + MySQL**
-- Desktop application with CRUD operations  
-👉 https://github.com/EashaAngali/optical-system
+### 1. Sahulat — Home Services Platform
 
----
+A responsive and interactive web application designed to help users explore home services, discover service providers, and manage service bookings through a user-friendly interface.
 
-### 🩸 Blood Management System
-- Built using **Java + DSA (HashMap)**
-- Efficient data storage & retrieval (desktop app)  
-👉 (https://github.com/EashaAngali/Blood-Management-System-Jawa-Swing-)
+**Key Features:**
 
----
+- Responsive and modern user interface
+- Service provider listings
+- Interactive booking system
+- Dynamic content using JavaScript and JSON
+- Mobile-friendly design
+- Smooth navigation and animations
 
-### 📚 Library Management System
-- Built using **Spring + JPA + MySQL**
-- REST APIs for managing books and records  
-👉(https://github.com/EashaAngali/Library_Management_System-)
+**Technologies:** HTML, CSS, JavaScript, JSON
+
+[View Repository](https://github.com/EashaAngali/Sahulat) | [Live Website](https://sahulate.onrender.com)
 
 ---
 
-### 🏥 Hospital Management System
-- Built using **Core Java + Hibernate**
-- Implemented database relationships & operations  
-👉(https://github.com/EashaAngali/Hospital-Management-System)
+### 2. Optical Management System
+
+A Java-based management application designed to organize and manage optical records through structured programming and database integration.
+
+**Technologies:** Java, OOP, MySQL
+
+[View Repository](https://github.com/EashaAngali/optical-system)
 
 ---
 
-## 📊 GitHub Stats
+### 3. Blood Management System
+
+A desktop-based application designed to manage blood records using Java Swing and data structures.
+
+**Technologies:** Java, Swing, HashMap, Data Structures
+
+[View Repository](https://github.com/EashaAngali/Blood-Management-System-Jawa-Swing-)
+
+---
+
+### 4. Library Management System
+
+A backend application designed to manage library records and operations through REST APIs and database integration.
+
+**Technologies:** Java, Spring Framework, JPA, REST APIs, MySQL
+
+[View Repository](https://github.com/EashaAngali/Library_Management_System-)
+
+---
+
+### 5. Hospital Management System
+
+A database-driven software application designed to manage hospital records using Java and Hibernate.
+
+**Technologies:** Java, Hibernate, MySQL
+
+[View Repository](https://github.com/EashaAngali/Hospital-Management-System)
+
+---
+
+## 📊 GitHub Statistics
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EashaAngali&show_icons=true&theme=tokyonight" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=EashaAngali&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EashaAngali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
+
+## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EashaAngali&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=EashaAngali&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
 
-## 🔥 Top Languages
+## 💻 Programming & Web Technologies
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EashaAngali&layout=compact&theme=tokyonight" />
+  <img src="https://skillicons.dev/icons?i=java,html,css,js,bootstrap,spring,hibernate,mysql,git,github,vscode,idea,postman&perline=7" />
 </p>
 
 ---
 
-## ⚡ Strengths
-- Strong grip on **OOP & Core Java**
-- Hands-on experience with **real projects**
-- Good understanding of **database design & queries**
+## 🌱 Currently Exploring
+
+- Advanced JavaScript and modern frontend development
+- Full-stack web application development
+- REST API integration
+- Software architecture and design patterns
+- Clean code and software engineering practices
 
 ---
 
-## 🤝 Connect with me
-<p>
-  <a href="mailto:eashaangalikhatri@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/easha-angali-50387a39b">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <a href="https://github.com/EashaAngali">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=EashaAngali&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
+
+<p align="center">
+  <i>Learning continuously. Building purposefully. Growing as a Software Engineer.</i>
 </p>
