@@ -78,17 +78,8 @@ A responsive and interactive web application designed to help users explore home
 
 ---
 
-### 2. Optical Management System
 
-A Java-based management application designed to organize and manage optical records through structured programming and database integration.
-
-**Technologies:** Java, OOP, MySQL
-
-[View Repository](https://github.com/EashaAngali/optical-system)
-
----
-
-### 3. Blood Management System
+### 2. Blood Management System
 
 A desktop-based application designed to manage blood records using Java Swing and data structures.
 
@@ -98,7 +89,7 @@ A desktop-based application designed to manage blood records using Java Swing an
 
 ---
 
-### 4. Library Management System
+### 3. Library Management System
 
 A backend application designed to manage library records and operations through REST APIs and database integration.
 
@@ -108,7 +99,7 @@ A backend application designed to manage library records and operations through 
 
 ---
 
-### 5. Hospital Management System
+### 4. Hospital Management System
 
 A database-driven software application designed to manage hospital records using Java and Hibernate.
 
